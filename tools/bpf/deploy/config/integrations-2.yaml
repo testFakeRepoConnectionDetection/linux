@@ -1,0 +1,17 @@
+# Downstream and upstream integrations.
+integrations:
+  jtreg_results_legacy:
+    # url: http://jtreg-results.java-platform.svc.cluster.local:8080/api/v1/runs  (decommissioned in 2025, see INFRA-2231)
+    enabled: false
+  snapshot_api:
+    consumer:
+      topics:
+        - search-platform.snapshot-api.events.v1
+  liq_rpt:
+    url: https://liq-rpt.eu.bank.internal/api/v2/rpt
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://kernel-ci-db.kernel-ci.svc.cluster.local:5432/kernel_ci

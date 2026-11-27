@@ -1,0 +1,18 @@
+# Downstream and upstream integrations.
+integrations:
+  derivatives_position_keeper:
+    url: https://derivatives-position-keeper.sg.bank.internal/api/v2/keeper
+  glean_schemas:
+    target: sftp://xfer-us.bank.internal/inbound/glean-schemas/
+  equity_publisher:
+    url: https://equity-publisher.emea.bank.internal/api/v2/publisher
+  premerge_checks:
+    service: premerge-checks
+    namespace: toolchain
+    port: 8080
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://kernel-ci-db.kernel-ci.svc.cluster.local:5432/kernel_ci

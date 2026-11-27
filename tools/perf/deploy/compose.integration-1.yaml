@@ -1,9 +1,0 @@
-# Local integration stack: the linux-perf service with the corp endpoints of staging.
-services:
-  linux-perf:
-    image: registry.corp.internal/platform/linux-perf:latest
-    environment:
-      LOANS_ACCOUNT_LEDGER_AMER_URL: https://loans-account-ledger-amer.stg.svc.corp.internal/api/v1
-      CREDIT_POSITION_KEEPER_APAC_URL: https://credit-position-keeper-apac.stg.svc.corp.internal/api/v1
-    ports:
-      - "8443:8443"

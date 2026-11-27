@@ -1,0 +1,8 @@
+# bpf-trace-store service settings
+bpf_trace_store:
+  mq:
+    listener:
+      queue: KERNEL_CI.BPF_TRACE_STORE.REQUEST
+      concurrency: 4
+  datasource:
+    url: jdbc:postgresql://kernel-ci-db.kernel-ci.svc.cluster.local:5432/kernel_ci

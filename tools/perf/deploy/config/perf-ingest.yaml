@@ -1,0 +1,8 @@
+# perf-ingest service settings
+perf_ingest:
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+    producer:
+      topic: kernel-ci.perf-ingest.events.v1
+  datasource:
+    url: jdbc:postgresql://kernel-ci-db.kernel-ci.svc.cluster.local:5432/kernel_ci

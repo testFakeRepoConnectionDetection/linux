@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: regzbot-api
+  namespace: kernel-ci
+  labels:
+    app: regzbot-api
+spec:
+  selector:
+    app: regzbot-api
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
